@@ -1,0 +1,18 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ct"
+version = "0.1.0"
+description = "Count tokens in a file"
+requires-python = ">=3.9"
+dependencies = [
+    "tiktoken",
+]
+
+[project.scripts]
+ct = "ct.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ct"]
